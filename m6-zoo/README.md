@@ -11,7 +11,7 @@
 
 - 互動作品：<https://joycewu0302.github.io/future-creature/?v=20261227>
 - 簡報 PDF（直開）：<https://joycewu0302.github.io/public-repo/m6-zoo/m6-%E7%B0%A1%E5%A0%B1.pdf>
-
+註：如遇m6導覽簡報無法打開，請直接點擊連結開啟簡報。
 ## 這一站要交的四件套
 
 - [ ] 程式碼：展出版本（要能用網址打開，`index.html` 放這個資料夾）
