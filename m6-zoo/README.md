@@ -9,7 +9,8 @@
 
 ## 作品網址
 
-- <https://joycewu0302.github.io/future-creature/?v=20261227>
+- 互動作品：<https://joycewu0302.github.io/future-creature/?v=20261227>
+- 簡報 PDF（直開）：<https://joycewu0302.github.io/public-repo/m6-zoo/m6-%E7%B0%A1%E5%A0%B1.pdf>
 
 ## 這一站要交的四件套
 
